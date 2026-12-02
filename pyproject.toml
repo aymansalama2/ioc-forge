@@ -1,0 +1,8 @@
+[project]
+name = "ioc-forge"
+version = "0.1.0"
+description = "Offline normalization and defanging for common indicators of compromise"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["."]

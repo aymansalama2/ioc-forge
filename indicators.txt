@@ -1,0 +1,4 @@
+hxxps://Malicious[.]Example/path
+203.0.113.10
+analyst@example.org
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
